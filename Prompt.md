@@ -1,4 +1,4 @@
-<NOTED THAT> :When I gave this prompt to ChatGPT, it didn't provide the entire code at once because the code was too long. Instead, it divided the response into four parts:
+Important : When I gave this prompt to ChatGPT, it didn't provide the entire code at once because the code was too long. Instead, it divided the response into four parts:
 Part 1: HTML (Complete)
 Part 2: CSS Variables + Global Styles
 Part 3: Main Section
