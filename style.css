@@ -1,0 +1,1032 @@
+* {
+    padding: 0;
+    margin: 0;
+    /* box-sizing: border-box; */
+
+}
+/* common color */
+.common-color {
+    background-color: #1D4ED8;
+    color: white;
+    border: none;
+    border-radius: 12px;
+}
+/* nav */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 8%;
+    /* background-color: antiquewhite; */
+}
+
+/* Problem below */
+ul {
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+a {
+    text-decoration: none;
+}
+button {
+    width: 100%;
+    margin-top: 20px;
+    padding: 12px;
+    background-color:#1D4ED8;
+    color: #FFFFFF;
+    cursor: pointer;
+    border: 1px solid #1D4ED8;
+    border-radius: 12px;
+}
+
+/* Background Image */
+header {
+    background-image:linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('./assets/banner.jpg');
+    height: 90vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    
+    /* align-items: center; */
+}
+.header-content {
+    color:#ffffff;
+    text-align: center;
+    
+}
+.header-content button {
+    width: 40%;
+    background-color: #1D4ED8;
+    color: white;
+    border-radius: 12px;
+    border: none;
+    margin-top: 120px;
+    font-size: larger;
+}
+.header-content h1 {
+    font-size: 4.5rem;
+   padding-bottom: 12px;
+}
+.header-content p {
+    font-size: medium;
+    padding-bottom: 5px;
+}
+span {
+    font-style: italic;
+}
+.header-content button:hover {
+    background-color: white;
+    color: #2563EB;
+}
+
+/* Meet the Speaker */
+.container {
+    padding: 80px 60px;
+}
+.container h1 {
+   padding-bottom: 56px;
+   text-align: center;
+   font-size: 3rem;
+   /* background-color: black; */
+   color: black;
+   font-style: bold;
+}
+.card-content {
+  display: grid;
+  grid-template-columns: repeat(2 ,1fr);
+  justify-content: center;
+  gap: 32px;
+  /* gap: 25px; */
+  /* margin-top: 70px; */
+}
+.card-content .card {
+    background-color: #FFFFFF;
+    border-radius: 12px;
+    border: 1px solid #E5E7EB;
+    overflow: hidden;
+}
+.card img {
+     width: 100%;
+    /* height: 260px; */
+    object-fit: cover;
+    display: block;
+}
+.card-body {
+    padding: 20px;
+}
+.category {
+    font-size: 12px;
+    color: #2563EB;
+    text-transform: uppercase;
+}
+.card h3 {
+    margin: 8px 0;
+    font-size: 24px;
+}
+
+/* Secure Your Spot card */
+
+.card-container {
+    padding: 80px 60px;
+}
+
+.pricing {
+    display: flex;
+    /* grid-template-columns: repeat(3 1fr); */
+    justify-content:center;
+    align-items: center;
+    margin-top: 40px;
+    gap: 25px;
+    
+    overflow: hidden;
+    /* box-shadow: 0 5px 20px
+    rgba (0,0,0,.15); */
+}
+
+.card1 {
+    background-color: #8888882f;
+}
+
+.card-top {
+    text-align: center;
+}
+
+.card-top h1 {
+    font-size: 3.5rem;
+    padding-bottom: 12px;
+}
+.card-top p {
+    color: #888888;
+}
+
+
+.card1 {
+    width: 300px;
+    background: FFFFFF;
+    border-radius: 15px;
+    padding: 30px;
+    border:1px solid #E5E7EB;
+}
+
+.card1 h4 {
+    /* text-align: left; */
+    /* padding-bottom: 8px; */
+    color: #888888;
+    
+} 
+
+.card1 h1 {
+    padding-top:5px;
+    font-size: 3.5rem;
+    /* text-align: left; */
+
+}
+
+.card1 p {
+    /* text-align:left; */
+    /* margin: 15px 0; */
+    color: #888888;
+}
+
+.card1 hr {
+    color: #88888880;
+    margin: 20px 0;
+}
+
+ul {
+    /* list-style: none; */
+    display: grid;
+    grid-template-columns: repeat(1 1fr);
+}
+
+.bottom-button {
+    width: 100%;
+    margin-top: 20px;
+    padding: 12px;
+    background-color:#2563EB;
+    color: #E5E7EB;
+    cursor: pointer;
+    border: 1px solid #1D4ED8;
+
+}
+.bottom-button:hover {
+    background-color: wheat;
+    color: black;
+}
+
+.card1 span {
+    color: #1D4ED8;
+}
+
+
+/* Special edition for Pro */
+
+.card-pro {
+    width: 300px;
+    /* background: FFFFFF; */
+    border-radius: 15px;
+    padding: 30px;
+    border:1px solid #E5E7EB;
+    color: white;
+}
+
+.card-pro:hover {
+    background-color: #06494eb9;
+    color: antiquewhite;
+}
+
+    .card-pro  h1{
+    padding-top:5px;
+    font-size: 3.5rem;
+    color: wheat;
+}
+
+.card-pro p {
+     color: white;
+}
+
+.card-pro h4 {
+     color: #1D4ED8;
+}
+.card-pro hr {
+    color: #88888880;
+    margin: 20px 0;
+}
+.card-pro ul {
+    /* list-style: none; */
+    display: grid;
+    grid-template-columns: repeat(1 1fr);
+}
+.card-pro {
+    background-color: black;
+}
+.card-pro span {
+    color: #1D4ED8;
+}
+   
+
+/*==============================
+      DEVCONF 2026 FEATURES
+===============================*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+.features-section{
+    width:100%;
+    padding:100px 8%;
+    background:#08111f;
+    background:linear-gradient(135deg,#08111f,#0c1830,#111827);
+}
+
+.section-title{
+    text-align:center;
+    max-width:760px;
+    margin:0 auto 70px;
+}
+
+.section-title span{
+    display:inline-block;
+    color:#38bdf8;
+    background:rgba(56,189,248,.12);
+    padding:8px 18px;
+    border-radius:50px;
+    font-size:14px;
+    font-weight:600;
+    letter-spacing:2px;
+    text-transform:uppercase;
+    border:1px solid rgba(56,189,248,.25);
+}
+
+.section-title h2{
+    color:#ffffff;
+    font-size:48px;
+    margin:25px 0 18px;
+    line-height:1.2;
+    font-weight:700;
+}
+
+.section-title p{
+    color:#9ca3af;
+    font-size:17px;
+    line-height:1.8;
+}
+
+.features-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:30px;
+}
+
+.feature-card{
+
+    background:rgba(255,255,255,.05);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    border-radius:22px;
+
+    padding:40px 32px;
+
+    backdrop-filter:blur(12px);
+
+    transition:.4s ease;
+
+    position:relative;
+
+    overflow:hidden;
+}
+
+.feature-card::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:-100%;
+
+    left:-100%;
+
+    width:250px;
+
+    height:250px;
+
+    background:rgba(56,189,248,.12);
+
+    border-radius:50%;
+
+    transition:.6s;
+}
+
+.feature-card:hover::before{
+
+    top:-70px;
+
+    left:-70px;
+}
+
+.feature-card:hover{
+
+    transform:translateY(-12px);
+
+    border-color:#38bdf8;
+
+    box-shadow:
+    0 20px 40px rgba(0,0,0,.45),
+    0 0 30px rgba(56,189,248,.18);
+}
+
+.feature-icon{
+
+    width:70px;
+
+    height:70px;
+
+    border-radius:18px;
+
+    background:linear-gradient(135deg,#2563eb,#38bdf8);
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:32px;
+
+    margin-bottom:25px;
+
+    box-shadow:0 10px 25px rgba(37,99,235,.35);
+}
+
+.feature-card h3{
+
+    color:#fff;
+
+    font-size:25px;
+
+    margin-bottom:18px;
+}
+
+.feature-card p{
+
+    color:#b7c0d0;
+
+    line-height:1.8;
+
+    font-size:16px;
+
+    margin-bottom:28px;
+}
+
+.feature-card a{
+
+    color:#38bdf8;
+
+    text-decoration:none;
+
+    font-weight:600;
+
+    transition:.3s;
+}
+
+.feature-card a:hover{
+
+    color:#ffffff;
+}
+
+.feature-card:hover .feature-icon{
+
+    transform:rotate(-8deg) scale(1.08);
+
+    transition:.4s;
+}
+
+
+/*==============================
+        FINAL POLISH
+===============================*/
+
+/* Smooth Animation */
+
+.feature-card{
+    animation:fadeUp .8s ease forwards;
+}
+
+@keyframes fadeUp{
+
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}
+
+
+/* Hover Line */
+
+.feature-card::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    bottom:0;
+
+    width:0;
+
+    height:4px;
+
+    background:linear-gradient(90deg,#38bdf8,#2563eb);
+
+    transition:.4s;
+
+}
+
+.feature-card:hover::after{
+
+    width:100%;
+
+}
+
+
+/* Title Hover */
+
+.feature-card:hover h3{
+
+    color:#38bdf8;
+
+    transition:.3s;
+
+}
+
+
+/* Paragraph */
+
+.feature-card:hover p{
+
+    color:#d6dce7;
+
+}
+
+
+/* Button Hover */
+
+.feature-card a{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    gap:8px;
+
+}
+
+.feature-card a:hover{
+
+    letter-spacing:.5px;
+
+}
+
+
+/* Scroll Effect */
+
+html{
+
+    scroll-behavior:smooth;
+
+}
+
+
+/* Responsive */
+
+@media(max-width:992px){
+
+.section-title h2{
+
+font-size:40px;
+
+}
+
+.features-section{
+
+padding:80px 6%;
+
+}
+
+}
+
+
+@media(max-width:768px){
+
+.features-container{
+
+grid-template-columns:1fr;
+
+}
+
+.section-title h2{
+
+font-size:34px;
+
+}
+
+.section-title p{
+
+font-size:15px;
+
+}
+
+.feature-card{
+
+padding:30px;
+
+}
+
+}
+
+
+@media(max-width:480px){
+
+.features-section{
+
+padding:70px 5%;
+
+}
+
+.section-title span{
+
+font-size:12px;
+
+}
+
+.section-title h2{
+
+font-size:28px;
+
+}
+
+.feature-icon{
+
+width:60px;
+
+height:60px;
+
+font-size:28px;
+
+}
+
+.feature-card h3{
+
+font-size:22px;
+
+}
+
+.feature-card p{
+
+font-size:15px;
+
+}
+
+}
+
+/* ===========================
+   SPEAKER IMAGE
+=========================== */
+
+.speaker-image{
+    flex:1;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.gradient-ring{
+
+    width:340px;
+    height:340px;
+
+    padding:6px;
+
+    border-radius:50%;
+
+    background:var(--gradient);
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    animation:float 5s ease-in-out infinite;
+}
+
+.gradient-ring img{
+
+    width:100%;
+    height:100%;
+
+    object-fit:cover;
+
+    border-radius:50%;
+
+    border:8px solid #08111f;
+}
+
+/* ===========================
+   CONTENT
+=========================== */
+
+.speaker-content{
+    flex:1;
+}
+
+.speaker-role{
+
+    display:inline-block;
+
+    padding:8px 18px;
+
+    border-radius:50px;
+
+    background:rgba(124,92,255,.15);
+
+    color:#18d2ff;
+
+    margin-bottom:18px;
+
+    font-size:.9rem;
+
+    letter-spacing:1px;
+}
+
+.speaker-content h3{
+
+    font-size:2.4rem;
+
+    margin-bottom:18px;
+}
+
+.speaker-content p{
+
+    color:var(--text);
+
+    margin-bottom:40px;
+}
+
+/* ===========================
+   INFO BOXES
+=========================== */
+
+.speaker-info{
+
+    display:flex;
+
+    gap:20px;
+
+    flex-wrap:wrap;
+
+    margin-bottom:40px;
+}
+
+.info-box{
+
+    flex:1;
+
+    min-width:130px;
+
+    text-align:center;
+
+    padding:24px;
+
+    border-radius:18px;
+
+    background:rgba(255,255,255,.05);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    transition:var(--transition);
+}
+
+.info-box h4{
+
+    font-size:2rem;
+
+    color:#18d2ff;
+
+    margin-bottom:8px;
+}
+
+.info-box span{
+
+    color:var(--text);
+
+    font-size:.9rem;
+}
+
+.info-box:hover{
+
+    transform:translateY(-8px);
+
+    background:rgba(255,255,255,.09);
+
+    box-shadow:0 0 30px rgba(24,210,255,.18);
+}
+
+/* ===========================
+   BUTTONS
+=========================== */
+
+.button-group{
+
+    display:flex;
+
+    gap:20px;
+
+    flex-wrap:wrap;
+}
+
+.btn-primary,
+.btn-secondary{
+
+    padding:15px 34px;
+
+    border-radius:50px;
+
+    font-weight:600;
+
+    transition:var(--transition);
+}
+
+/* Primary Button */
+
+.btn-primary{
+
+    background:var(--gradient);
+
+    color:#fff;
+
+    box-shadow:0 10px 30px rgba(124,92,255,.35);
+}
+
+.btn-primary:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:0 20px 40px rgba(124,92,255,.55);
+}
+
+/* Secondary Button */
+
+.btn-secondary{
+
+    border:1px solid rgba(255,255,255,.18);
+
+    background:rgba(255,255,255,.05);
+
+    backdrop-filter:blur(12px);
+}
+
+.btn-secondary:hover{
+
+    background:rgba(255,255,255,.10);
+
+    transform:translateY(-5px);
+
+    border-color:#18d2ff;
+}
+
+/* ===========================
+   FLOAT ANIMATION
+=========================== */
+
+@keyframes float{
+
+    0%{
+        transform:translateY(0);
+    }
+
+    50%{
+        transform:translateY(-12px);
+    }
+
+    100%{
+        transform:translateY(0);
+    }
+}
+
+/* ===========================
+   CARD HOVER EFFECT
+=========================== */
+
+.speaker-card{
+    transition: transform .4s ease,
+                box-shadow .4s ease;
+}
+
+.speaker-card:hover{
+
+    transform: translateY(-8px);
+
+    box-shadow:
+        0 25px 70px rgba(0,0,0,.45),
+        0 0 40px rgba(124,92,255,.18);
+}
+
+/* ===========================
+   IMAGE HOVER
+=========================== */
+
+.gradient-ring{
+
+    transition: .4s ease;
+}
+
+.gradient-ring:hover{
+
+    transform: scale(1.03);
+
+    box-shadow:
+        0 0 25px rgba(124,92,255,.45),
+        0 0 60px rgba(24,210,255,.20);
+}
+
+/* ===========================
+   ACCESSIBILITY
+=========================== */
+
+a:focus-visible{
+
+    outline:3px solid #18d2ff;
+
+    outline-offset:4px;
+
+    border-radius:50px;
+}
+
+/* ===========================
+   TABLET
+=========================== */
+
+@media (max-width:992px){
+
+    .speaker-card{
+
+        flex-direction:column;
+
+        text-align:center;
+
+        gap:40px;
+    }
+
+    .speaker-info{
+
+        justify-content:center;
+    }
+
+    .button-group{
+
+        justify-content:center;
+    }
+
+    .section-heading h2{
+
+        font-size:2.5rem;
+    }
+
+}
+
+/* ===========================
+   MOBILE
+=========================== */
+
+@media (max-width:768px){
+
+    .speaker-section{
+
+        padding:72px 20px;
+    }
+
+    .speaker-card{
+
+        padding:32px 24px;
+    }
+
+    .gradient-ring{
+
+        width:260px;
+        height:260px;
+    }
+
+    .section-heading h2{
+
+        font-size:2rem;
+    }
+
+    .speaker-content h3{
+
+        font-size:2rem;
+    }
+
+    .speaker-info{
+
+        flex-direction:column;
+    }
+
+    .button-group{
+
+        flex-direction:column;
+    }
+
+    .btn-primary,
+    .btn-secondary{
+
+        width:100%;
+
+        text-align:center;
+    }
+
+}
+
+/* ===========================
+   SMALL MOBILE
+=========================== */
+
+@media (max-width:480px){
+
+    .gradient-ring{
+
+        width:220px;
+        height:220px;
+    }
+
+    .section-heading h2{
+
+        font-size:1.7rem;
+    }
+
+    .speaker-content h3{
+
+        font-size:1.6rem;
+    }
+
+    .speaker-card{
+
+        padding:24px 18px;
+    }
+
+}
